@@ -20,7 +20,7 @@ let package = Package(
     ],
     dependencies: [
         // Mark: Dependencies Begin
-        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0-beta1"),
+        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0"),
         // Mark: Dependencies End
     ],
     // Mark: Targets
@@ -38,13 +38,13 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATAmazonAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATAmazonAdapter.zip",
-            checksum: "10e0e7a8c63a203683055a73d9989ded80ec242d672338aee03d38d111995270"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATAmazonAdapter.zip",
+            checksum: "5279bfcf8015719062f39f85231fc2940c809b36b6327d75fb1e8103d95c631b"
         ),
         .binaryTarget(
             name: "AATDTBiOSSDK",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/DTBiOSSDK.zip",
-            checksum: "1149fa65bc46a48901f97d4634734057079e3358e27f2fa9c8a70d120267cd71"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/DTBiOSSDK.zip",
+            checksum: "e2ecce05c56fdef55de4ba8fe10f2fee8237672595c579200e38665257bbba8b"
         ),
     ]
 )
